@@ -1,4 +1,3 @@
-## CCView
 A rectangular area that can be subclassed and rendered to.
 ### Constructor
 CCView(*number* x, *number* y, *number* width, *number* height)
