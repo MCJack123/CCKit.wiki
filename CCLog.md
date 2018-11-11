@@ -1,11 +1,11 @@
 A logging system for applications. Creates `CCLog.default` which is a global log that automatically combines all other `CCLog`s.
-### Constructor
+## Constructor
 CCLog(*string* name)
 * name: The name of the log file
-### Properties
+## Properties
 * *boolean* showInDefaultLog: Whether to send messages to `CCLog.default`. Defaults to `true`.
 * *table* shell: A reference to the `shell` API used by the program. Set this to give better feedback in the tracebacks.
-### Methods
+## Methods
 * *nil* open(): Opens the file for writing logs. Call this before using the logger.
 * *nil* close(): Closes the file. Call this when done using the logger.
 * *nil* debug(*string* text\[, *string* class\[, *number* lineno\]\]): Log text as a debug message.
@@ -32,7 +32,7 @@ CCLog(*string* name)
     * errortext: Message text placed at the top
     * class: The class reporting the message
     * lineno: The relevant line number to the message
-### Notes
+## Notes
 When this API is loaded, a default logger is created that logs to `CCKit/logs/default.log`. This can be used without creating a custom logger.  
 Any messages sent here will automatically be sent to the terminal window. Also, all loggers that are created will automatically send their messages to the default logger, unless `showInDefaultLog` is set to `false`.  
 There are a few differences between a `CCLog` and the default log:
