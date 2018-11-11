@@ -1,6 +1,6 @@
 A rectangular area that can be subclassed and rendered to.
 ## Constructor
-CCView(*number* x, *number* y, *number* width, *number* height)
+CCView(*number* x, *number* y, *number* width, *number* height) <- [[CCEventHandler]]
 * x: The X position of the view
 * y: The Y position of the view
 * width: The width of the view
