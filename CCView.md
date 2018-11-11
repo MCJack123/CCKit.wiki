@@ -1,11 +1,11 @@
 A rectangular area that can be subclassed and rendered to.
-### Constructor
+## Constructor
 CCView(*number* x, *number* y, *number* width, *number* height)
 * x: The X position of the view
 * y: The Y position of the view
 * width: The width of the view
 * height: The height of the view
-### Properties
+## Properties
 * *table* parentWindow: The ComputerCraft window this view is inside
 * _[[CCApplication]]_ currentApplication: The application this view is registered to
 * *table* window: The ComputerCraft window this view is drawing to
@@ -18,7 +18,7 @@ CCView(*number* x, *number* y, *number* width, *number* height)
     * *number* height: The height of the view
     * *number* absoluteX: The absolute X position of the view
     * *number* absoluteY: The absolute Y position of the view
-### Methods
+## Methods
 * *nil* setBackgroundColor(*color* color)
     * color: The color to set the background to
 * *nil* draw(): Draws the view and all subviews. Override to add custom drawing. Make sure to redraw all subviews if overridden.
@@ -32,6 +32,6 @@ CCView(*number* x, *number* y, *number* width, *number* height)
     * absoluteX: The absolute Y of the [[CCWindow]] that this view is inside
 * *nil* deregisterSubview(_CCView_ view): Deregisters a subview from the application.
     * view: The subview to deregister
-### Notes
+## Notes
 Anything that is displayed on screen (aside from a window) is a view. GUI elements are just subclasses of CCView.  
 To create your own view type, create a function with the name of your new class and create a new CCView variable inside it. Then override the `draw()` method and add whatever code you want to use to draw onto the screen. Lastly, remember to return the new modified CCView from the function.
