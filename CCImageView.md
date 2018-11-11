@@ -18,5 +18,6 @@ The image format is as follows:
 * *number* height: The height of the image in mini-pixels
 * *number* termWidth: The width of the image in characters
 * *number* termHeight: The height of the image in characters  
+
 This table is saved with `textutils.serialize()` and loaded with `textutils.unserialize()`. The creator of the view is responsible for loading the file into a table.  
 See [testimage.lon](https://github.com/MCJack123/CCKit/blob/master/testimage.lon) to see how the table is arranged. (The `lon` extension stands for Lua Object Notation, which I made up since this isn't JSON.)
