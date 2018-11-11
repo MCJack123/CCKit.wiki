@@ -1,12 +1,12 @@
 The main manager for the application. Handles events and redistributes them to other objects.  
-### Constructor
+## Constructor
 CCApplication(*string* name)
 * name: The name of the application (registered in the logs)
-### Properties
+## Properties
 * *boolean* isApplicationRunning: Whether to run the loop. Set to `true` before calling `runLoop()`. Only useful with coroutines.
 * *color* backgroundColor: The color of the background
 * *object* log: The logger (see [[CCLog]]). If `name` is `nil`, this will be [[CCLog]].default. <u>Use this to log, do not make a new `CCLog`!</u>
-### Methods
+## Methods
 * *nil* setBackgroundColor(*color* color): Sets the color that will be drawn in the background.
     * color: The color to set
 * *nil* registerObject(*object* win, *string* name\[, *boolean* up = true\]): Registers an object's events with the application.
