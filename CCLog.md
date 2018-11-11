@@ -1,4 +1,3 @@
-## CCLog
 A logging system for applications. Creates `CCLog.default` which is a global log that automatically combines all other `CCLog`s.
 ### Constructor
 CCLog(*string* name)
