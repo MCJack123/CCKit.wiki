@@ -1,4 +1,3 @@
-## CCButton
 A view that can be clicked to produce an action.
 ### Constructor
 CCButton(*number* x, *number* y, *number* width, *number* height) <- [[CCView]], [[CCEventHandler]]
