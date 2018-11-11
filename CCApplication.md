@@ -1,4 +1,3 @@
-## CCApplication
 The main manager for the application. Handles events and redistributes them to other objects.  
 ### Constructor
 CCApplication(*string* name)
