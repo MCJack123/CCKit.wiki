@@ -7,7 +7,7 @@ CCView(*number* x, *number* y, *number* width, *number* height) <- [[CCEventHand
 * height: The height of the view
 ## Properties
 * *table* parentWindow: The ComputerCraft window this view is inside
-* _[[CCApplication]]_ currentApplication: The application this view is registered to
+* _[[CCApplication]]_ application: The application this view is registered to
 * *table* window: The ComputerCraft window this view is drawing to
 * *table* subviews: The subviews owned by this view
 * *color* backgroundColor: The color of the background of the view
