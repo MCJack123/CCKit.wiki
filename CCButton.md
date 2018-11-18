@@ -1,6 +1,6 @@
 A view that can be clicked to produce an action.
 ## Constructor
-CCButton(*number* x, *number* y, *number* width, *number* height) <- [[CCView]], [[CCEventHandler]]
+CCButton(*number* x, *number* y, *number* width, *number* height) <- [[CCControl]]
 * x: The X position of the button
 * y: The Y position of the button
 * width: The width of the button
