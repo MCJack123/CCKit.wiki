@@ -16,8 +16,9 @@ CCWindow(*number* x, *number* y, *number* width, *number* height) <- [[CCEventHa
 * *table* defaultFrame: The frame of the window when not maximized
 * _[[CCViewController]]_ viewController: The view controller that holds the views inside the window
 * *color* repaintColor: The default color of the window when there isn't a view controller
-* _[[CCApplication]]_ currentApplication: The application this window is registered to
+* _[[CCApplication]]_ application: The application this window is registered to
 * *boolean* maximized: Whether the window is maximized
+* *boolean* maximizable: Whether the window can be maximized (hides/shows green box in title bar)
 ## Methods
 * *nil* redraw(): Redraws the window.
 * *nil* resize(*number* newWidth, *number* newHeight): Resizes the window to a new size.
@@ -30,3 +31,4 @@ CCWindow(*number* x, *number* y, *number* width, *number* height) <- [[CCEventHa
     * app: The application to register the window to
 * *nil* registerObject(_[[CCEventHandler]]_ obj): Registers an object to the application. Use this instead of [[CCApplication]].registerObject().
     * obj: The object to register, must conform to [[CCEventHandler]]
+* *nil* close(): Closes the window.
