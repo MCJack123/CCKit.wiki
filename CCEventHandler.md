@@ -1,4 +1,7 @@
 A protocol/interface that [[CCApplication]] uses to handle events.
+## Constructor
+CCEventHandler(*string* class)
+* class: The name of the class of object
 ## Properties
 * *string* name: A unique name for the object
 * *string* class: The name of the class of object
