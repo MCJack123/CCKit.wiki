@@ -1,6 +1,9 @@
 A view that can be toggled on and off.
 ## Constructor
 CCCheckbox(*number* x, *number* y[, *string* text]) <- [[CCControl]]
+* x: The X position of the checkbox
+* y: The Y position of the checkbox
+* text: Optional, text to display next to the checkbox
 ## Properties
 * *boolean* isOn: The state of the checkbox
 * *string* text: The text to draw next to the checkbox
