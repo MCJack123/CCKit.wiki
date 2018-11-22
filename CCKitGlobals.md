@@ -12,3 +12,18 @@ This file **MUST** be placed at `/CCKit/CCKitGlobals.lua` for the other classes 
 * *color* buttonHighlightedSelectedColor: The color of a highlighted selected button
 * *color* buttonDisabledColor: The color of a disabled button
 * *color* buttonDisabledTextColor: The color of the text in a disabled button
+
+## Global Functions
+These functions are available at the global scope and are not addressed in CCKitGlobals.
+* *function* require(*string* class): Returns the constructor for a class.
+    * class: The name of the class
+    * Returns: The constructor of the class
+* *nil* loadAPI(*string* class): Loads a CCKit API from CCKitDir.
+    * class: The name of the API
+* *table* multipleInheritance(...): Combines tables to allow multiple inheritance.
+    * ...: The tables/objects to combine
+    * Returns: The new combined object
+* *table* deepCopy(*table* orig): Copies a table and its values recursively.
+    * orig: The original table to copy
+    * Returns: A copy of orig
+* *nil* setEGAColors(): For CC 1.8 only; sets the color palette to EGA colors.
