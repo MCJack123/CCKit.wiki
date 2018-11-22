@@ -5,6 +5,7 @@ CCEventHandler(*string* class)
 ## Properties
 * *string* name: A unique name for the object
 * *string* class: The name of the class of object
+* *boolean* hasEvents: Set to true for compatibility with [[CCView]]
 * *table* events: The events this object listens to
     * *table* `<event name>`: The actions and objects to call on each event. See all events [on the CC wiki](http://www.computercraft.info/wiki/Os.pullEvent#Event_types).
         * *function* func: The function to call
