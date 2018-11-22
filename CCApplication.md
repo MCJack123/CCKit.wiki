@@ -6,6 +6,7 @@ CCApplication(*string* name)
 * *boolean* isApplicationRunning: Whether to run the loop. Set to `true` before calling `runLoop()`. Only useful with coroutines.
 * *color* backgroundColor: The color of the background
 * *object* log: The logger (see [[CCLog]]). If `name` is `nil`, this will be [[CCLog]].default. <u>Use this to log, do not make a new `CCLog`!</u>
+* *boolean* showName: Whether to show the name of the program at the top
 ## Methods
 * *nil* setBackgroundColor(*color* color): Sets the color that will be drawn in the background.
     * color: The color to set
