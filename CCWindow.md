@@ -32,3 +32,5 @@ CCWindow(*number* x, *number* y, *number* width, *number* height) <- [[CCEventHa
 * *nil* registerObject(_[[CCEventHandler]]_ obj): Registers an object to the application. Use this instead of [[CCApplication]].registerObject().
     * obj: The object to register, must conform to [[CCEventHandler]]
 * *nil* close(): Closes the window.
+* *nil* present(*CCWindow* newwin): Shows a window on screen.
+    * newwin: The new window to show
