@@ -2,9 +2,11 @@ This table contains constants for use with CCKit's inner workings. These values 
 This file **MUST** be placed at `/CCKit/CCKitGlobals.lua` for the other classes to find what they need. Other ones can be placed in the folder specified in CCKitDir.
 ## Constants
 * *string* CCKitDir: The main directory where all of the CCKit files are located
+* *boolean* shouldDoubleRequire: Whether require/loadAPI should try to load an API when it's already loaded
 * *color* titleBarColor: The color of all title bars
 * *color* titleBarTextColor: The color of all title bar text
 * *color* windowBackgroundColor: The color of the background of windows
+* *boolean* liveWindowMove: Whether windows should redraw their contents while moving
 * *color* defaultTextColor: The default color of text
 * *color* buttonColor: The color of a normal button
 * *color* buttonSelectedColor: The color of a selected button
